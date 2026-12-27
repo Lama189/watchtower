@@ -1,0 +1,61 @@
+# Everything here stays out of the build context and image layers.
+
+# Client data
+data
+artifacts
+engagements
+exports
+**/*.har
+**/*.pcap
+**/*.pcapng
+**/*.burp
+**/*.dump
+**/*.sql.gz
+
+# Secrets
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+
+# VCS, CI, agent and editor files
+.git
+.gitignore
+.gitattributes
+.github
+.claude
+CLAUDE.md
+CLAUDE.local.md
+.idea
+.vscode
+
+# Built inside the image
+bin
+watchtower
+vendor
+web/dist
+**/node_modules
+**/.vite
+**/*.tsbuildinfo
+
+# Not needed for the build
+**/testdata
+**/*_test.go
+**/*.test
+**/*.out
+**/*.prof
+**/coverage
+**/coverage.*
+**/__pycache__
+**/.venv
+**/*.log
+tmp
+docs
+*.md
+Dockerfile*
+docker-compose*.yml
+compose*.yml
+.dockerignore
+**/.DS_Store

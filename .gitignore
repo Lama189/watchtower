@@ -1,0 +1,65 @@
+# --- Client data: must never reach the repository ---
+/data/
+/artifacts/
+/engagements/
+/exports/
+*.har
+*.pcap
+*.pcapng
+*.burp
+*.dump
+*.sql.gz
+# Fictional fixtures for tests are allowed
+!**/testdata/**/*.har
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# --- Go ---
+/bin/
+/watchtower
+*.exe
+*.test
+*.out
+*.prof
+coverage.*
+/vendor/
+go.work
+go.work.sum
+
+# --- Frontend ---
+node_modules/
+/web/dist/*
+# Keeps go:embed working before the first frontend build
+!/web/dist/.gitkeep
+/web/coverage/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Python scripts ---
+__pycache__/
+*.py[cod]
+.venv/
+
+# --- Local overrides ---
+docker-compose.override.yml
+compose.override.yml
+.claude/settings.local.json
+CLAUDE.local.md
+
+# --- Logs, temp, OS, editors ---
+*.log
+/tmp/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
